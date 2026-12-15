@@ -1,0 +1,161 @@
+{
+  "a11y": {
+    "skipLink": "Pular para o conteúdo principal",
+    "toggleTheme": "Alternar tema claro ou escuro",
+    "selectLanguage": "Selecionar idioma",
+    "mainNav": "Navegação principal",
+    "desktopNav": "Navegação principal desktop",
+    "mobileNav": "Navegação principal móvel",
+    "goHome": "Ir para o início",
+    "quickLinks": "Links rápidos",
+    "socialLinks": "Contatos externos",
+    "carouselIndicators": "Indicadores do carrossel",
+    "carouselPrevious": "Projeto anterior",
+    "carouselNext": "Próximo projeto",
+    "carouselItem": "{{current}} de {{total}}"
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "header": {
+    "title": "Gustavo Vieira",
+    "subtitle": "APIs Robustas & Arquitetura Escalável"
+  },
+  "profile": {
+    "jobTitle": "Desenvolvedor Backend Java"
+  },
+  "sections": {
+    "home": {
+      "badge": "Especialização",
+      "title": "Desenvolvedor Backend Java",
+      "subtitle": "Desenvolvimento de APIs RESTful resilientes, seguras e de alta performance. Teste as soluções diretamente por aqui através do Playground interativo.",
+      "livePrompt": "Meus projetos estão online. Teste-os abaixo.",
+      "ctaProjects": "Explorar Projetos & Playground",
+      "ctaContact": "Entrar em Contato"
+    },
+    "about": {
+      "badge": "Sobre Mim",
+      "title": "Perfil Profissional & Arquitetura",
+      "subtitle": "Especialista em construir serviços distribuídos, regras de negócio complexas, otimização de banco de dados e observabilidade.",
+      "bio": "Sou desenvolvedor backend júnior, formado em Análise e Desenvolvimento de Sistemas, residindo atualmente em João Pessoa. Meu foco é Java e Spring Boot, gosto de construir APIs REST bem organizadas, com código separado em camadas, persistência em PostgreSQL e regras de negócio claras. Nos meus projetos já trabalhei com autenticação JWT, migrações com Flyway, validação de dados e documentação com OpenAPI/Swagger. Também fui além do backend: criei um app Android em Kotlin que consome uma das minhas próprias APIs. Como backend tem pouco apelo visual, montei este site com um Playground, onde você pode testar as principais funcionalidades dos meus projetos. Estou buscando minha primeira oportunidade como desenvolvedor backend, para aprender com um time e entregar código claro e organizado.",
+      "downloadResume": "Baixar currículo"
+    },
+    "projects": {
+      "badge": "Projetos em Produção",
+      "title": "Projetos & Playground Interativo",
+      "subtitle": "Explore os projetos backend com demonstrações reais conectadas aos serviços no Render.",
+      "scenariosCountSingle": "1 cenário interativo",
+      "scenariosCountPlural": "{{count}} cenários interativos",
+      "testBtn": "Testar",
+      "liveApi": "API Real",
+      "statelessAuth": "Auth Stateless",
+      "quickTest": "Teste em 30 segundos"
+    },
+    "contact": {
+      "badge": "Contato",
+      "title": "Vamos Conversar?",
+      "subtitle": "Disponível para oportunidades profissionais e projetos freelance. Respondo rapidamente.",
+      "emailBtn": "Enviar E-mail (Gmail)",
+      "whatsappBtn": "Conversar no WhatsApp",
+      "emailSubject": "Contato pelo portfólio",
+      "whatsappMessage": "Olá! Vi seu portfólio e gostaria de conversar."
+    }
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Escuro",
+    "switchToLight": "Mudar para modo claro",
+    "switchToDark": "Mudar para modo escuro"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados.",
+    "builtWith": "Construído com Angular (SSR) & Tailwind CSS.",
+    "backendDev": "Focado em desenvolvimento Backend."
+  },
+  "common": {
+    "loading": "Carregando...",
+    "viewDetails": "Ver detalhes",
+    "liveDemo": "Demonstração ao vivo"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço solicitado não existe. Volte ao início para continuar navegando.",
+    "home": "Voltar ao início"
+  },
+  "playground": {
+    "status": {
+      "waking": "Conectando-se ao servidor… {{seconds}}s",
+      "wakingA11y": "Conectando-se ao servidor",
+      "online": "Online",
+      "unavailable": "Indisponível",
+      "checking": "Verificando..."
+    },
+    "backToProjects": "Voltar aos projetos",
+    "repo": "GitHub",
+    "open": "Abrir Playground",
+    "retry": "Tentar novamente",
+    "docs": "Documentação",
+    "demoWarning": "Os dados de demonstração são temporários e resetam periodicamente",
+    "sessionActive": "Sessão demo ativa",
+    "recordedBanner": "Exemplo gravado: não é uma resposta ao vivo",
+    "tryLive": "Tentar ao vivo",
+    "scenarios": "Cenários",
+    "executeAll": "Executar tudo",
+    "restart": "Reiniciar",
+    "executeDisabled": "A execução está disponível quando o backend estiver online.",
+    "viewRecorded": "Ver exemplo gravado",
+    "networkFailure": "Falha de rede, CORS ou timeout. O cenário pode ser reiniciado em modo gravado.",
+    "authBearer": "Bearer · sessão demo",
+    "authNone": "Sem autenticação",
+    "executeStep": "Executar passo",
+    "copyCurl": "Copiar como cURL",
+    "copied": "Copiado",
+    "editRequest": "Editar request",
+    "path": "Path",
+    "body": "Body",
+    "invalidPath": "Path inválido.",
+    "unresolvedVar": "Variável não resolvida",
+    "editLimitExceeded": "Limite de 10 KB excedido.",
+    "invalidJson": "JSON inválido.",
+    "sessionRenewed": "Sessão renovada",
+    "recorded": "gravado",
+    "copyResult": "Copiar resultado",
+    "truncated": "O corpo excedeu 50 KB e foi truncado.",
+    "underTheHood": "Por baixo dos panos",
+    "emptyCode": "Nenhum trecho de código disponível para este projeto no momento.",
+    "emptyDiagrams": "Nenhum diagrama disponível para este projeto no momento.",
+    "errors": {
+      "bootTimeout": "O servidor não respondeu dentro do tempo de inicialização.",
+      "requestFailed": "Falha ao executar a requisição.",
+      "invalidPath": "Path inválido: a requisição deve usar o baseUrl do projeto.",
+      "sessionFailed": "Não foi possível criar a sessão demo.",
+      "rateLimited": "Limite de requisições da demo atingido, tente novamente em alguns segundos",
+      "rateLimitedRetry": "Limite de requisições da demo atingido, tente novamente em {{seconds}}s",
+      "networkCorsTimeout": "Falha de rede, CORS ou timeout.",
+      "saveNotFound": "Não foi possível salvar \"{{varName}}\": jsonPath \"{{jsonPath}}\" não encontrou valor.",
+      "statusExpected": "Esperado: {{status}}",
+      "statusUnexpected": "Inesperado: recebeu {{status}}; esperado {{expected}}.",
+      "statusDone": "Concluído: {{status}}",
+      "statusOr": " ou ",
+      "statusUndefined": "não definido"
+    },
+    "tabs": { "highlights": "Decisões técnicas", "code": "Código", "diagrams": "Diagramas" },
+    "result": {
+      "expected": "esperado",
+      "unexpected": "inesperado",
+      "done": "concluído",
+      "running": "executando",
+      "failed": "falhou",
+      "skipped": "ignorado",
+      "pending": "pendente"
+    },
+    "notFound": {
+      "title": "Projeto não encontrado",
+      "description": "Não existe um projeto com este identificador.",
+      "home": "Voltar ao início"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gustavov138.github.io/Site-Portfolio/sitemap.xml
